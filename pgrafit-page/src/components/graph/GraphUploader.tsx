@@ -1,6 +1,6 @@
 "use client";
 import React, { useState, ChangeEvent } from "react";
-import Graph_Generator from "@/components/graph/graphGenerator";
+import Graph_Generator from "@/components/graph/GraphGenerator";
 import UploadButton from "@/components/ui/UploadButton";
 
 const GraphUploader: React.FC = () => {
