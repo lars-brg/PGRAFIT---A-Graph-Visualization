@@ -60,7 +60,7 @@ This software is an integral part of academic research on data visualization. Th
 Developed by:
 
 * **Miguel Edson** – Developer & Researcher (UFC - Sobral Campus).
-* **Advisor:** [Insert Advisor's Name Here]
+* **Advisor:** Evilásio Costa Júnior
 * **Institution:** Federal University of Ceará (UFC).
 
 ---
